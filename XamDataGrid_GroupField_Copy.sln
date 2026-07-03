@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XamDataGrid_GroupField_Copy", "XamDataGrid_GroupField_Copy\XamDataGrid_GroupField_Copy.csproj", "{D1218717-0BE2-43F2-81D0-CE88BDE334BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1218717-0BE2-43F2-81D0-CE88BDE334BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1218717-0BE2-43F2-81D0-CE88BDE334BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1218717-0BE2-43F2-81D0-CE88BDE334BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1218717-0BE2-43F2-81D0-CE88BDE334BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7476D725-089C-40D1-9667-1C20058A23BF}
+	EndGlobalSection
+EndGlobal

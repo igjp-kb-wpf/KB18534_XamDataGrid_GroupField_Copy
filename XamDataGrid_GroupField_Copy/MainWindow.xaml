@@ -1,0 +1,35 @@
+<Window x:Class="XamDataGrid_GroupField_Copy.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:igWPF="http://schemas.infragistics.com/xaml/wpf"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XamDataGrid_GroupField_Copy"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="300" Width="900">
+    <Grid>
+        <igWPF:XamDataGrid  x:Name="xamDataGrid1" DataSource="{Binding}" ClipboardCopying="xamDataGrid1_ClipboardCopying" ClipboardPasting="xamDataGrid1_ClipboardPasting">
+            <igWPF:XamDataGrid.FieldLayoutSettings>
+                <igWPF:FieldLayoutSettings AutoGenerateFields="False" AllowClipboardOperations="All"/>
+            </igWPF:XamDataGrid.FieldLayoutSettings>
+            <igWPF:XamDataGrid.FieldLayouts>
+                <igWPF:FieldLayout>
+                    <igWPF:FieldLayout.FieldSettings>
+                        <igWPF:FieldSettings CellClickAction="SelectRecord"/>
+                    </igWPF:FieldLayout.FieldSettings>
+                    <igWPF:Field Name="AAA" />
+                    <igWPF:FieldGroup Label="BBB">
+                        <igWPF:Field Name="B1"/>
+                        <igWPF:Field Name="B2"/>
+                    </igWPF:FieldGroup>
+                    <igWPF:Field Name="CCC" />
+                    <igWPF:FieldGroup Label="DDD">
+                        <igWPF:Field Name="D1"/>
+                        <igWPF:Field Name="D2"/>
+                    </igWPF:FieldGroup>
+                    <igWPF:Field Name="EEE" />
+                </igWPF:FieldLayout>
+            </igWPF:XamDataGrid.FieldLayouts>
+        </igWPF:XamDataGrid>
+    </Grid>
+</Window>
